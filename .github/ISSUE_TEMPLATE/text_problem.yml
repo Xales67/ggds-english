@@ -1,0 +1,55 @@
+name: Text / display problem
+description: A typo, odd English, a wrong name, text overflowing its box, or a crash.
+labels: ["text"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Patch version
+      placeholder: v2.35b
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: Stage
+      description: As shown in the game or on the route map (e.g. 10a, X4a, SP3a). Write "menu" for menus.
+      placeholder: 10a
+    validations:
+      required: true
+  - type: textarea
+    id: line
+    attributes:
+      label: The line as it appears on screen
+      description: Copy it as exactly as you can, with the speaker's name.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Typo or grammar
+        - Odd or unnatural English
+        - Wrong or inconsistent name
+        - Text overflows its box or is cut off
+        - Still in Japanese (only if the stage is listed as translated)
+        - Crash or freeze
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and suggestion
+      description: What you expected, and a better wording if you have one.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag an image here if you can.
+  - type: input
+    id: emulator
+    attributes:
+      label: Emulator or hardware
+      placeholder: DeSmuME 0.9.13 / melonDS / flashcart…

@@ -1,14 +1,40 @@
 # SD Gundam G Generation DS — English translation patch
 
-English fan translation of *SD Gundam G Generation DS* (Bandai, 2005, Nintendo DS, Japan only).
-An independent translation, made from the Japanese text, reviewed line by line and checked in game.
+English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATION DS, Bandai, 2005, Nintendo DS, Japan only).
 
-**Download:** see the [Releases](../../releases) page (patch `.bps`).
-**Progress, stage by stage:** https://xales67.github.io/ggds-english/
+**Current version: v2.35 beta (25 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
-## You need your own Japanese ROM
+<p align="center">
+  <img src="docs/img/battle.png" width="260" alt="Battle dialogue and attack selection">
+  <img src="docs/img/backstage.png" width="260" alt="BackStage menu">
+  <img src="docs/img/unit-stats.png" width="260" alt="Unit stats screen">
+</p>
 
-This repository and its downloads contain **no game data**. The patch applies to the unmodified Japanese cartridge (game code **ASGJ**):
+## About this translation
+
+An independent translation, made from the Japanese text. Every line is translated, reviewed, and then each stage is played through: its story events are checked in game against the game's own script.
+
+- Story dialogue, briefings and battle dialogue in English
+- Menus, lists and many on-screen images redrawn in English
+- Established English names for each Gundam series wherever one exists
+- The version is shown on the title screen, next to the copyright lines, and in the ROM banner
+
+This is my first ROM hacking project. It is built with the help of Claude (Anthropic's AI), which helped write the tools and draft the translation; every stage is then played and checked by hand.
+
+## Status
+
+| Part | State |
+|---|---|
+| Main story: common route, route A (UC), route B (AU), X stages | Translated; a large part already checked in game |
+| Special Game sessions, route A (SP1a–SP7a) | Translated, not yet checked in game |
+| Special Game sessions, route B (SP1b–SP7b) | Not translated yet |
+| Tutorial and a few bonus sessions | Partly translated |
+
+Untranslated lines show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
+
+## How to patch
+
+You need your own dump of the Japanese cartridge (game code **ASGJ**). This repository and its downloads contain **no game data**.
 
 | | |
 |---|---|
@@ -16,18 +42,44 @@ This repository and its downloads contain **no game data**. The patch applies to
 | CRC32 | `F0EF3C40` |
 | SHA-1 | `12443b91297a57bcd2ace8da989c26ae635a79fd` |
 
-## How to patch
-
 1. Check that your ROM matches the table above.
-2. Apply the `.bps` patch with one of these:
-   - **Rom Patcher JS**, in the browser (nothing is uploaded): https://github.com/marcrobledo/RomPatcher.js
-   - **Floating IPS (Flips)**: https://github.com/Alcaro/Flips
-3. The version is shown on the title screen, next to the copyright lines, and in the ROM banner.
+2. Download the `.bps` patch from the [Releases](../../releases) page.
+3. Apply it with **Rom Patcher JS** (in the browser, nothing is uploaded: https://github.com/marcrobledo/RomPatcher.js) or **Floating IPS** (https://github.com/Alcaro/Flips).
+4. The patched ROM is 67,108,864 bytes.
 
-Untranslated lines (route B Special Game sessions, tutorial) still show the original Japanese.
+Tested in **DeSmuME 0.9.13**. If the game stutters in DeSmuME, turn on *Auto-minimize skipping* in the frame-skip settings.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/img/scout-map.png" width="260" alt="Scout map">
+  <img src="docs/img/id-commands.png" width="260" alt="ID commands of a pilot">
+  <img src="docs/img/organize.png" width="260" alt="Organize units">
+</p>
+<p align="center">
+  <img src="docs/img/victory-conditions.png" width="260" alt="Victory and defeat conditions">
+  <img src="docs/img/options.png" width="260" alt="Options">
+</p>
+
+## FAQ
+
+**Where can I get the ROM?** Not here. Please dump your own cartridge; don't ask for ROMs.
+
+**Will my saves keep working with a newer version of the patch?** Yes, saves (.dsv) from earlier versions of this patch work with newer ones.
+
+**Does it work on real hardware / flashcarts?** It has been tested in DeSmuME. Reports from melonDS, real hardware or flashcarts are welcome.
+
+## Reporting a problem
+
+Open an [Issue](../../issues/new/choose) with the *Text / display problem* form. The most useful reports give the patch version, the stage, the line as shown on screen, and a screenshot.
+
+## Credits
+
+- Translation, tools and in-game testing: **Xales**, with the help of Claude (Anthropic)
+- Many thanks to the authors of the **GameFAQs** guides and of the **Chinese strategy guide by cnut1648** (https://github.com/cnut1648/sd-gundam-g-generation-ds): their work on stage conditions, hidden characters and routes was a huge help.
 
 ## Disclaimer
 
-Unofficial fan project by Xales, not affiliated with or endorsed by Bandai Namco, Sunrise or Sotsu.
+Unofficial fan project, not affiliated with or endorsed by Bandai Namco, Sunrise or Sotsu.
 *SD Gundam G Generation DS* and all related names and characters belong to their respective owners.
-Please only patch a game you own.
+No ROM or other game data is distributed here: please only patch a game you own.
