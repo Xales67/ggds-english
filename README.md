@@ -5,9 +5,10 @@ English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATI
 **Current version: v2.36 beta (25 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
 <p align="center">
-  <img src="docs/img/battle.png" width="260" alt="Battle dialogue and attack selection">
-  <img src="docs/img/backstage.png" width="260" alt="BackStage menu">
-  <img src="docs/img/unit-stats.png" width="260" alt="Unit stats screen">
+  <img src="docs/img/title-screen.png" width="200" alt="Title screen with the patch version">
+  <img src="docs/img/battle.png" width="200" alt="Battle dialogue and attack selection">
+  <img src="docs/img/backstage.png" width="200" alt="BackStage menu">
+  <img src="docs/img/unit-stats.png" width="200" alt="Unit stats screen">
 </p>
 
 ## About this translation
@@ -60,6 +61,15 @@ Tested in **DeSmuME 0.9.13**. If the game stutters in DeSmuME, turn on *Auto-min
 <p align="center">
   <img src="docs/img/victory-conditions.png" width="260" alt="Victory and defeat conditions">
   <img src="docs/img/options.png" width="260" alt="Options">
+</p>
+<p align="center">
+  <img src="docs/img/team-commands.png" width="260" alt="Team attack commands">
+  <img src="docs/img/doghatia.png" width="260" alt="Story dialogue during a battle">
+  <img src="docs/img/oz-soldier.png" width="260" alt="Story dialogue during a battle">
+</p>
+<p align="center">
+  <img src="docs/img/natarle.png" width="420" alt="Story dialogue on the map">
+  <img src="docs/img/game-over.png" width="260" alt="Game over screen">
 </p>
 
 ## FAQ
