@@ -76,6 +76,11 @@ Tested in **DeSmuME 0.9.13**. If the game stutters in DeSmuME, turn on *Auto-min
 
 https://github.com/user-attachments/assets/f6565d08-9e50-4386-bccb-fc14bc1856d7
 
+
+https://github.com/user-attachments/assets/e30782bb-60f1-45a7-8498-4cf905abc369
+
+
+
 ## FAQ
 
 **Where can I get the ROM?** Not here. Please dump your own cartridge; don't ask for ROMs.
