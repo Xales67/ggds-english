@@ -72,6 +72,10 @@ Tested in **DeSmuME 0.9.13**. If the game stutters in DeSmuME, turn on *Auto-min
   <img src="docs/img/game-over.png" width="260" alt="Game over screen">
 </p>
 
+## Video
+
+https://github.com/user-attachments/assets/f6565d08-9e50-4386-bccb-fc14bc1856d7
+
 ## FAQ
 
 **Where can I get the ROM?** Not here. Please dump your own cartridge; don't ask for ROMs.
