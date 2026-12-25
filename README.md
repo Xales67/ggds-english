@@ -83,6 +83,8 @@ https://github.com/user-attachments/assets/e30782bb-60f1-45a7-8498-4cf905abc369
 
 ## FAQ
 
+**What is the "EN v… by Xales" text on the title screen?** The patch version. It helps identify which patch you're using when reporting issues.
+
 **Where can I get the ROM?** Not here. Please dump your own cartridge; don't ask for ROMs.
 
 **Will my saves keep working with a newer version of the patch?** Yes, saves (.dsv) from earlier versions of this patch work with newer ones.
