@@ -2,7 +2,7 @@
 
 English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATION DS, Bandai, 2005, Nintendo DS, Japan only).
 
-**Current version: v2.35 beta (25 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
+**Current version: v2.36 beta (25 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
 <p align="center">
   <img src="docs/img/battle.png" width="260" alt="Battle dialogue and attack selection">
@@ -26,11 +26,12 @@ This is my first ROM hacking project. It is built with the help of Claude (Anthr
 | Part | State |
 |---|---|
 | Main story: common route, route A (UC), route B (AU), X stages | Translated; a large part already checked in game |
-| Special Game sessions, route A (SP1a–SP7a) | Translated, not yet checked in game |
-| Special Game sessions, route B (SP1b–SP7b) | Not translated yet |
-| Tutorial and a few bonus sessions | Partly translated |
+| Special Game sessions, routes A and B (SP1a–SP7a, SP1b–SP7b) | Translated, not yet checked in game |
+| Tutorial, Extra / Free Battle sessions, test stages | Translated, partly checked in game |
+| Menus, lists, battle quotes, mission previews | Translated |
+| Unit encyclopedia, character profiles, sound test titles | Not translated yet |
 
-Untranslated lines show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
+All story dialogue is now translated. The few remaining untranslated parts (encyclopedia, profiles, a handful of images) show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
 
 ## How to patch
 

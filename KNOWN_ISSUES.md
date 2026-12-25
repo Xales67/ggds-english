@@ -1,19 +1,19 @@
-# Known issues (v2.35 beta)
+# Known issues (v2.36 beta)
 
 Already known, no need to report these.
 
 ## Not translated yet
 
-- Special Game sessions of route B (SP1b–SP7b)
-- The tutorial and a few bonus sessions (partly translated)
+- Unit encyclopedia and character profiles (Library)
+- Sound test titles (BGM, sound effects, cutscene list)
+- A few on-screen images (see the [progress page](https://xales67.github.io/ggds-english/))
 
 These show the original Japanese text.
 
 ## Text and display
 
-- **Organize → Units**: the range of some weapons (e.g. *Mega Cannon*) still shows a Japanese character (間).
-- **Unit stats**: the special ability is spelled *Psycoframe*, while story dialogue says *psycho-frame*; one spelling will be chosen.
-- **Unit stats, FF Barrier**: the line "Pow; stronger ones deal 30% less damage" reads awkwardly and will be reworded.
+- **Organize → Units**: the range of some weapons (e.g. *Mega Cannon*) may still show a Japanese character (間, "indirect"); being checked.
+- Sessions translated in v2.36 (route B Special Game, tutorial) have not been played through yet: speaker names in some lines may be off.
 
 ## Emulation
 
