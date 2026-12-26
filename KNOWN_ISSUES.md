@@ -17,5 +17,6 @@ These show the original Japanese text.
 
 ## Emulation
 
+- Tested in emulators only (DeSmuME). The patched ROM is 64 MB (a standard DS cartridge size) and its header is valid, so modern flashcarts and TWiLight Menu++ should be fine, but this has not been checked yet: reports from real hardware or flashcarts are welcome. Very old Slot-2 (GBA slot) linkers with 256 Mbit of memory cannot hold a 64 MB ROM.
 - DeSmuME: with forced frame skipping the game can stutter; turn on *Auto-minimize skipping*.
 - A rare black top screen (the screen stays dark until a button is pressed) has been seen in DeSmuME; it is being investigated.
