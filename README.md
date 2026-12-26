@@ -35,6 +35,15 @@ This is my first ROM hacking project. It is built with the help of Claude (Anthr
 
 All story dialogue, the Library and the sound test are now translated. The few remaining untranslated parts (a handful of images) show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
 
+## What's next
+
+No fixed schedule: this is a hobby project.
+
+- Play through the remaining sessions in game (Special Game route B first)
+- A consistency pass on mission conditions and a full proofreading pass
+- The last few on-screen images (sort buttons, "First Strike" banner, a few badges)
+- Small cosmetic fixes (some off-centre labels and battle buttons)
+
 ## How to patch
 
 You need your own dump of the Japanese cartridge (game code **ASGJ**). This repository and its downloads contain **no game data**.
