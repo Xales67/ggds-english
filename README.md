@@ -13,7 +13,7 @@ English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATI
 
 ## About this translation
 
-An independent translation, made from the Japanese text. Every line is translated, reviewed, and then each stage is played through: its story events are checked in game against the game's own script.
+An independent translation, made from the Japanese text. Every line is drafted and reviewed, then each stage is played through and its story events are checked in game against the game's own script. In-game checking is still in progress.
 
 - Story dialogue, briefings and battle dialogue in English
 - Menus, lists and many on-screen images redrawn in English
