@@ -50,7 +50,7 @@ You need your own dump of the Japanese cartridge (game code **ASGJ**). This repo
 3. Apply it with **Rom Patcher JS** (in the browser, nothing is uploaded: https://github.com/marcrobledo/RomPatcher.js) or **Floating IPS** (https://github.com/Alcaro/Flips).
 4. The patched ROM is 67,108,864 bytes.
 
-Tested in **DeSmuME 0.9.13**. If the game stutters in DeSmuME, turn on *Auto-minimize skipping* in the frame-skip settings.
+Tested mainly in **DeSmuME 0.9.13**; lightly tested in **melonDS 1.1** (stage 00, saving / loading, battles, and the Extra menus: profiles, BGM, sound effects, cutscenes). Saves can be moved from DeSmuME to melonDS: in DeSmuME, *File → Export Backup Memory* as a raw .sav, then in melonDS *File → Import savefile*. If the game stutters in DeSmuME, turn on *Auto-minimize skipping* in the frame-skip settings.
 
 ## Screenshots
 
