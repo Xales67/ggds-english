@@ -39,7 +39,7 @@ All story dialogue, the Library and the sound test are now translated. The few r
 
 No fixed schedule: this is a hobby project.
 
-- Play through the remaining sessions in game (Special Game route B first)
+- Play through the remaining sessions in game (currently replaying route A; we'll see what to play next as we learn how the game works)
 - A consistency pass on mission conditions and a full proofreading pass
 - The last few on-screen images (sort buttons, "First Strike" banner, a few badges)
 - Small cosmetic fixes (some off-centre labels and battle buttons)
