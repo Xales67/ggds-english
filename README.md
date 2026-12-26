@@ -2,7 +2,7 @@
 
 English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATION DS, Bandai, 2005, Nintendo DS, Japan only).
 
-**Current version: v2.36 beta (25 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
+**Current version: v2.38 beta (26 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
 <p align="center">
   <img src="docs/img/title-screen.png" width="200" alt="Title screen with the patch version">
@@ -28,11 +28,12 @@ This is my first ROM hacking project. It is built with the help of Claude (Anthr
 |---|---|
 | Main story: common route, route A (UC), route B (AU), X stages | Translated; a large part already checked in game |
 | Special Game sessions, routes A and B (SP1a–SP7a, SP1b–SP7b) | Translated, not yet checked in game |
-| Tutorial, Extra / Free Battle sessions, test stages | Translated, partly checked in game |
+| Tutorial | Translated and checked in game |
+| Extra / Free Battle sessions, test stages | Translated, partly checked in game |
 | Menus, lists, battle quotes, mission previews | Translated |
-| Unit encyclopedia, character profiles, sound test titles | Not translated yet |
+| Library: unit encyclopedia, character profiles, sound test (BGM, SE, cutscenes) | Translated and checked in game |
 
-All story dialogue is now translated. The few remaining untranslated parts (encyclopedia, profiles, a handful of images) show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
+All story dialogue, the Library and the sound test are now translated. The few remaining untranslated parts (a handful of images) show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
 
 ## How to patch
 
@@ -53,6 +54,16 @@ Tested in **DeSmuME 0.9.13**. If the game stutters in DeSmuME, turn on *Auto-min
 
 ## Screenshots
 
+<p align="center">
+  <img src="docs/img/character-profiles.png" width="260" alt="Character profiles list, sorted A-Z">
+  <img src="docs/img/character-profile.png" width="260" alt="Character profile">
+  <img src="docs/img/unit-profile.png" width="260" alt="Unit profile">
+</p>
+<p align="center">
+  <img src="docs/img/ev-scenes.png" width="260" alt="Cutscene list (EV Scenes)">
+  <img src="docs/img/bgm-mode.png" width="260" alt="BGM titles">
+  <img src="docs/img/se-mode.png" width="260" alt="Sound effect names">
+</p>
 <p align="center">
   <img src="docs/img/scout-map.png" width="260" alt="Scout map">
   <img src="docs/img/id-commands.png" width="260" alt="ID commands of a pilot">
