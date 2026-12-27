@@ -2,7 +2,9 @@
 
 English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATION DS, Bandai, 2005, Nintendo DS, Japan only).
 
-**Current version: v2.38 beta (26 December 2026)** · [Download](../../releases) · [Progress, stage by stage](https://xales67.github.io/ggds-english/) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
+**Current version: v2.38 beta (26 December 2026)** · [Download](../../releases) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
+
+**[Project status](https://xales67.github.io/ggds-english/)**: overall progress, what's coming in the next release, next goals, known issues and stage-by-stage checks.
 
 <p align="center">
   <img src="docs/img/title-screen.png" width="200" alt="Title screen with the patch version">
