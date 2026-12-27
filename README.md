@@ -28,12 +28,12 @@ This is my first ROM hacking project. It is built with the help of Claude (Anthr
 
 | Part | State |
 |---|---|
-| Main story: common route, route A (UC), route B (AU), X stages | Translated; a large part already checked in game |
+| Main story: common route, route A (UC), route B (AU), X stages | Translated; a large part played through in game (scenes and events work), full proofreading still to come |
 | Special Game sessions, routes A and B (SP1a–SP7a, SP1b–SP7b) | Translated, not yet checked in game |
 | Tutorial | Translated and checked in game |
 | Extra / Free Battle sessions, test stages | Translated, partly checked in game |
 | Menus, lists, battle quotes, mission previews | Translated |
-| Library: unit encyclopedia, character profiles, sound test (BGM, SE, cutscenes) | Translated and checked in game |
+| Library: unit encyclopedia, character profiles, sound test (BGM, SE, cutscenes) | Translated; all screens work in game, only some entries read so far |
 
 All story dialogue, the Library and the sound test are now translated. The few remaining untranslated parts (a handful of images) show the original Japanese text. The [progress page](https://xales67.github.io/ggds-english/) lists every stage, how to reach it, and the story events found in the game's script (with what has already been seen in game).
 
