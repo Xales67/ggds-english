@@ -48,6 +48,10 @@ No fixed schedule: this is a hobby project.
 
 ## How to patch
 
+> [!CAUTION]
+> **Always apply the patch to your clean Japanese ROM, not to a ROM already patched with an earlier version.**  
+> **Keep an untouched copy of your original ROM for future updates.**
+
 You need your own dump of the Japanese cartridge (game code **ASGJ**). This repository and its downloads contain **no game data**.
 
 | | |
@@ -57,7 +61,7 @@ You need your own dump of the Japanese cartridge (game code **ASGJ**). This repo
 | SHA-1 | `12443b91297a57bcd2ace8da989c26ae635a79fd` |
 
 1. Check that your ROM matches the table above.
-2. Download the `.bps` patch from the [Releases](../../releases) page. Always apply it to your clean Japanese ROM, not to a ROM already patched with an earlier version.
+2. Download the `.bps` patch from the [Releases](../../releases) page.
 3. Apply it with **Rom Patcher JS** (in the browser, nothing is uploaded: https://github.com/marcrobledo/RomPatcher.js) or **Floating IPS** (https://github.com/Alcaro/Flips).
 4. The patched ROM is 67,108,864 bytes.
 
