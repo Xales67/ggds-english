@@ -49,8 +49,12 @@ No fixed schedule: this is a hobby project.
 ## How to patch
 
 > [!CAUTION]
-> **Always apply the patch to your clean Japanese ROM, not to a ROM already patched with an earlier version.**  
-> **Keep an untouched copy of your original ROM for future updates.**
+>
+> **1) Keep an untouched copy of your original ROM for future updates: never overwrite or delete it.**
+>
+> **2) Always apply the patch to your clean Japanese ROM, not to a ROM already patched with an earlier version.**
+>
+> **3) Give your patched ROM a distinctive name (e.g. `GGDS_EN_v2.38b.nds`) to avoid mixing them up later.**
 
 You need your own dump of the Japanese cartridge (game code **ASGJ**). This repository and its downloads contain **no game data**.
 
