@@ -2,7 +2,7 @@
 
 English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATION DS, Bandai, 2005, Nintendo DS, Japan only).
 
-**Current version: v2.38 beta (26 December 2026)** · [Download](../../releases) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
+**Current version: v2.39 beta (29 December 2026)** · [Download](../../releases) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
 **[Project status](https://xales67.github.io/ggds-english/)**: overall progress, what's coming in the next release, next goals, known issues and stage-by-stage checks.
 
@@ -43,7 +43,7 @@ No fixed schedule: this is a hobby project.
 
 - Play through the remaining sessions in game (currently replaying route A; we'll see what to play next as we learn how the game works)
 - A consistency pass on mission conditions and a full proofreading pass
-- The last few on-screen images (sort buttons, "First Strike" banner, a few badges)
+- The last few on-screen images (sort buttons, "First Strike" banner, a few badges, a button in MS Develop)
 - Small cosmetic fixes (some off-centre labels and battle buttons)
 
 ## How to patch
@@ -54,7 +54,7 @@ No fixed schedule: this is a hobby project.
 >
 > **2) Always apply the patch to your clean Japanese ROM, not to a ROM already patched with an earlier version.**
 >
-> **3) Give your patched ROM a distinctive name (e.g. `GGDS_EN_v2.38b.nds`) to avoid mixing them up later.**
+> **3) Give your patched ROM a distinctive name (e.g. `GGDS_EN_v2.39b.nds`) to avoid mixing them up later.**
 
 You need your own dump of the Japanese cartridge (game code **ASGJ**). This repository and its downloads contain **no game data**.
 

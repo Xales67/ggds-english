@@ -2,6 +2,21 @@
 
 Public versions of the English translation patch. Patches are on the [Releases](../../releases) page.
 
+## v2.39 beta — 29 December 2026
+
+- **Fixed a bug of the original game: the top screen staying black** when your team is attacked and the response menu appears. It happened when Unit List was the last menu opened before the enemy attack (the original Japanese game has the same bug).
+- Fixed: garbled text after the weapon name in some battle lines (mostly ship attack orders, e.g. Bright: "Good! / Mega Particle Gun, fire all together!").
+
+  Before / after:
+
+<p>
+  <img src="docs/img/fix-weapon-line-before.png" width="380" alt="Before: garbled text after the weapon name">
+  <img src="docs/img/fix-weapon-line-after.png" width="380" alt="After: Mega Particle Gun, fire all together!">
+</p>
+
+- Stage 11a: Mineva is now introduced as "her" in the first line.
+- Split screen: the confirm button now reads *Move* (was still in Japanese).
+
 ## v2.38 beta — 26 December 2026
 
 - **Library translated**: all 513 unit and character profiles, with their list screens, titles and buttons in English.
