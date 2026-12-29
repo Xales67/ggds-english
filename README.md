@@ -71,10 +71,12 @@ You need your own dump of the Japanese cartridge (game code **ASGJ**). This repo
 
 ### Keeping your save
 
-Saves from earlier versions of the patch keep working, but emulators look for a save file with the same name as the ROM. If your new patched ROM has a different name, **rename your save file to match it** (keep a copy of the old one first, just in case):
+Saves from earlier versions of the patch keep working, but emulators look for a save file with the same name as the ROM. If your new patched ROM has a different name, **rename your save file to match it**:
 
 - **DeSmuME**: the `.dsv` file in the `Battery` folder (e.g. `GGDS_EN_v2.39b.dsv`). *File → Import Backup Memory* also works.
 - **melonDS**: the `.sav` file next to the ROM.
+
+**Before updating, keep a copy of your current save somewhere safe**, just in case.
 
 Tested mainly in **DeSmuME 0.9.13**; lightly tested in **melonDS 1.1** (stage 00, saving / loading, battles, and the Extra menus: profiles, BGM, sound effects, cutscenes). Saves can be moved from DeSmuME to melonDS: in DeSmuME, *File → Export Backup Memory* as a raw .sav, then in melonDS *File → Import savefile*. If the game stutters in DeSmuME, turn on *Auto-minimize skipping* in the frame-skip settings.
 
