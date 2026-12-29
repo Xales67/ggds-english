@@ -43,7 +43,7 @@ No fixed schedule: this is a hobby project.
 
 - Play through the remaining sessions in game (currently replaying route A; we'll see what to play next as we learn how the game works)
 - A consistency pass on mission conditions and a full proofreading pass
-- The last few on-screen images (sort buttons, "First Strike" banner, a few badges, a button in MS Develop)
+- The last few on-screen images (sort menu, a few badges, a button in MS Develop)
 - Small cosmetic fixes (some off-centre labels and battle buttons)
 
 ## How to patch
