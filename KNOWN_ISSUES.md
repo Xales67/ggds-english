@@ -1,4 +1,4 @@
-# Known issues (v2.39 beta)
+# Known issues (v2.40 beta)
 
 Already known, no need to report these. They are sorted by origin: problems of this translation patch, and bugs that the original Japanese game already has.
 
@@ -6,7 +6,7 @@ Already known, no need to report these. They are sorted by origin: problems of t
 
 ## Not translated yet
 
-- A few on-screen images still show the original Japanese text (sort buttons, a save screen detail, some battle badges; see the [progress page](https://xales67.github.io/ggds-english/)).
+- A few on-screen images still show the original Japanese text (a save screen detail, some battle badges; see the [progress page](https://xales67.github.io/ggds-english/)).
 
 ## Text and display
 

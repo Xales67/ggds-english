@@ -2,7 +2,7 @@
 
 English fan translation of *SD Gundam G Generation DS* (SDガンダム GGENERATION DS, Bandai, 2005, Nintendo DS, Japan only).
 
-**Current version: v2.39 beta (29 December 2026)** · [Download](../../releases) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
+**Current version: v2.40 beta (1 January 2027)** · [Download](../../releases) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md)
 
 **[Project status](https://xales67.github.io/ggds-english/)**: overall progress, what's coming in the next release, next goals, known issues and stage-by-stage checks.
 
@@ -44,7 +44,7 @@ No fixed schedule: this is a hobby project.
 - Play through the remaining sessions in game (currently replaying route A; we'll see what to play next as we learn how the game works)
 - A consistency pass on mission conditions and a full proofreading pass
 - The last few on-screen images (a few small badges)
-- Small cosmetic fixes (some off-centre labels and battle buttons)
+- Interface polish (experimental): trying a tile-sharing rework so that a few buttons can be properly centered and outlined. No promise yet: it will only ship if it works cleanly.
 
 ## How to patch
 
@@ -54,7 +54,7 @@ No fixed schedule: this is a hobby project.
 >
 > **2) Always apply the patch to your clean Japanese ROM, not to a ROM already patched with an earlier version.**
 >
-> **3) Give your patched ROM a distinctive name (e.g. `GGDS_EN_v2.39b.nds`) to avoid mixing them up later.**
+> **3) Give your patched ROM a distinctive name (e.g. `GGDS_EN_v2.40b.nds`) to avoid mixing them up later.**
 
 You need your own dump of the Japanese cartridge (game code **ASGJ**). This repository and its downloads contain **no game data**.
 
@@ -73,7 +73,7 @@ You need your own dump of the Japanese cartridge (game code **ASGJ**). This repo
 
 Saves from earlier versions of the patch keep working, but emulators look for a save file with the same name as the ROM. If your new patched ROM has a different name, **rename your save file to match it** (keep a copy of the old one first, just in case):
 
-- **DeSmuME**: the `.dsv` file in the `Battery` folder (e.g. `GGDS_EN_v2.39b.dsv`). *File → Import Backup Memory* also works.
+- **DeSmuME**: the `.dsv` file in the `Battery` folder (e.g. `GGDS_EN_v2.40b.dsv`). *File → Import Backup Memory* also works.
 - **melonDS**: the `.sav` file next to the ROM.
 
 Tested mainly in **DeSmuME 0.9.13**; lightly tested in **melonDS 1.1** (stage 00, saving / loading, battles, and the Extra menus: profiles, BGM, sound effects, cutscenes). Saves can be moved from DeSmuME to melonDS: in DeSmuME, *File → Export Backup Memory* as a raw .sav, then in melonDS *File → Import savefile*. If the game stutters in DeSmuME, turn on *Auto-minimize skipping* in the frame-skip settings.

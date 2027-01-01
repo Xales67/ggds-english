@@ -2,6 +2,16 @@
 
 Public versions of the English translation patch. Patches are on the [Releases](../../releases) page.
 
+## v2.40 beta — 1 January 2027
+
+- **Battle images translated**: the *First Strike* banner and the yellow battle messages (*SP Down*, *ID Seal*, *Move Seal*, *Hold Back*).
+- **Sort menu translated** (Y in Organize › Stats; *JP Order* sorts by the original Japanese order).
+- *R Dev. Chart* button in MS Develop › Modify translated.
+- Organize › Units › Characters: the *Assigned* badge re-centred, *Unassigned* shortened to *Free*.
+- Map command menu: the *Form* label is now centred; shop buttons re-centred (*Repair*, *Modify*, *Boost*).
+- Glemy's "kingdom of Zabi blood" now worded the same way everywhere (stages 14a, 15a-1 and his battle quotes).
+- Stages 14a, 15a-1, 15a-2 and 16a replayed and checked in game: see the [project status page](https://xales67.github.io/ggds-english/).
+
 ## v2.39 beta — 29 December 2026
 
 - **Fixed a bug of the original game: the top screen staying black** when your team is attacked and the response menu appears. It happened when Unit List was the last menu opened before the enemy attack (the original Japanese game has the same bug).
