@@ -44,7 +44,7 @@ No fixed schedule: this is a hobby project.
 - Play through the remaining sessions in game (currently replaying route A; we'll see what to play next as we learn how the game works)
 - A consistency pass on mission conditions and a full proofreading pass
 - The last few on-screen images (a few small badges)
-- Interface polish (experimental): trying a tile-sharing rework so that a few buttons can be properly centered and outlined. No promise yet: it will only ship if it works cleanly.
+- Interface polish: the tile-sharing rework works (first buttons fixed, see below); a few more buttons may follow.
 
 ## How to patch
 
